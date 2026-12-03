@@ -5,6 +5,10 @@
 
 - 🎓 Estudando **Ciência da Computação** na SUA FACULDADE
 
+
+
+
+
  **Site Maré Segura | 2026** 🔍
 
 [![Maré Segura](https://img.shields.io/badge/-%20-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://sites.google.com/cesar.school/projetos-1-grupo-3-2026/home)
