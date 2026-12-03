@@ -10,7 +10,7 @@
 </p>
 
 ---
-- 🎓 Estudando **Ciência da Computação** no CesarSchool
+- 🎓 Estudando **Ciência da Computação** no **Cesar School**
 - 🌱 Aprendendo mais sobre **Python** e **JavaScript**
 - 🤝 Aberta a oportunidades 
 - 💬 Pergunte-me sobre `Arduino`, `Python` e `JavaScript`
