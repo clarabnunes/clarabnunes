@@ -5,7 +5,7 @@
 <h1 align="center">Hi, stalker! 🌟<br>Eu sou Clara Nunes</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/clara-nunes-88656b437/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/clarabnunes/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:claranunesne@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> 
 </p>
 
