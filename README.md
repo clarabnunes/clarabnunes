@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Clara Nunes" width="100%">
+</p>
+
 <h1 align="center">Hi, stalker! 🌟<br>Eu sou Clara Nunes</h1>
 
 <p align="center">
