@@ -1,4 +1,4 @@
-<h1 align="center">Olá stalker! 👋<br>Eu sou Clara Nunes</h1>
+<h1 align="center">Olá stalker! 🌟<br>Eu sou Clara Nunes</h1>
 
 ---
 
