@@ -5,15 +5,14 @@
   <a href="mailto:claranunesne@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> 
 </p>
 
+---
+- 🎓 Estudando **Ciência da Computação** no CesarSchool
+- 🌱 Aprendendo mais sobre **Python** e **JavaScript**
+- 🤝 Aberta a oportunidades 
+- 💬 Pergunte-me sobre `Arduino`, `Python` e `JavaScript`
+
 
 ---
-
-
-- 🎓 Estudando **Ciência da Computação** na SUA FACULDADE
-
-
-
-
 
  **Site Maré Segura | 2026** 🔍
 
@@ -22,7 +21,6 @@
 **Linguagens** 💻
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Web** 🌐
