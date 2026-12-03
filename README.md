@@ -1,8 +1,4 @@
-<h1 align="center">Hello, humans! 👋<br>Eu sou a SEU NOME</h1>
-
-<p align="center">
-  Apaixonada por jogos indie, desenvolvimento web e hardware com Arduino 🌊
-</p>
+<h1 align="center">Olá stalker! 👋<br>Eu sou Clara Nunes</h1>
 
 ---
 
@@ -17,8 +13,8 @@
 
 **Desenvolvimento Web** 🌐
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
 **Hardware e Eletrônica** 🔌
 
